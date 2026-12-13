@@ -1,5 +1,5 @@
 {
-  "version": "0.9.0-rc.3",
-  "url": "https://cyberwriter.app",
-  "notes": "Release candidate 3: shows its full build number and checks for updates."
+  "version": "1.0.0-beta.2",
+  "url": "https://github.com/uncSoft/cyberwriter-app/releases/tag/windows-1.0.0-beta.2",
+  "notes": "Public beta 2: images in AI chat, search in the graph window, Insert Image from File, and #tag clicks that filter the sidebar."
 }
