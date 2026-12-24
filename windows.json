@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0-beta.2",
-  "url": "https://github.com/uncSoft/cyberwriter-app/releases/tag/windows-1.0.0-beta.2",
-  "notes": "Public beta 2: images in AI chat, search in the graph window, Insert Image from File, and #tag clicks that filter the sidebar."
+  "version": "1.0.0-beta.3",
+  "url": "https://github.com/uncSoft/cyberwriter-app/releases/tag/windows-1.0.0-beta.3",
+  "notes": "Public beta 3: Publish to GitHub (a note as a web page or a Markdown file, several notes at once, pages that ask for a password), and AI results that land after a table or code block instead of splitting it."
 }
