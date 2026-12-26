@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Download cyberWriter for Windows</title>
+<!-- The address that never changes: it forwards to the release named in ../windows.json, the
+     same file the app's update check reads. Updating that file is all a release needs. -->
+<style>
+  body { font: 17px/1.6 system-ui, sans-serif; margin: 18vh auto 0; max-width: 32em; padding: 0 20px; background: #0b0d10; color: #e6e8eb; }
+  a { color: #6cc4ff; }
+</style>
+</head>
+<body>
+<h1>cyberWriter for Windows</h1>
+<p id="say">Taking you to the latest version…</p>
+<p><a id="go" href="https://github.com/uncSoft/cyberwriter-app/releases">All downloads</a></p>
+<script>
+  const releases = 'https://github.com/uncSoft/cyberwriter-app/releases/';
+  fetch('../windows.json', { cache: 'no-cache' })
+    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(({ version, url }) => {
+      if (!String(url).startsWith(releases)) throw new Error('unexpected address');
+      const go = document.getElementById('go');
+      go.href = url; go.textContent = 'Download cyberWriter ' + version;
+      location.replace(url);
+    })
+    .catch(() => { document.getElementById('say').textContent = 'Choose the newest Windows version from the list:'; });
+</script>
+</body>
+</html>
