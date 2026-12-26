@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0-beta.3",
-  "url": "https://github.com/uncSoft/cyberwriter-app/releases/tag/windows-1.0.0-beta.3",
-  "notes": "Public beta 3: Publish to GitHub (a note as a web page or a Markdown file, several notes at once, pages that ask for a password), and AI results that land after a table or code block instead of splitting it."
+  "version": "1.0.0-beta.4",
+  "url": "https://github.com/uncSoft/cyberwriter-app/releases/tag/windows-1.0.0-beta.4",
+  "notes": "Public beta 4, recommended for everyone: fixes a bug that could garble a note changed by another program, a crash and empty right-click menus, and adds dragging pictures and text into a note."
 }
