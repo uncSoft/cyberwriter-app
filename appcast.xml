@@ -6,6 +6,68 @@
         <description>cyberWriter Updates</description>
         <language>en</language>
         <item>
+            <title>Version 3.998</title>
+            <link>https://cyberwriter.app</link>
+            <sparkle:version>3.998</sparkle:version>
+            <sparkle:shortVersionString>3.998</sparkle:shortVersionString>
+            <pubDate>Wed, 30 Dec 2026 14:15:42 -0500</pubDate>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/uncSoft/cyberwriter-app/releases/download/3.998/cyberWriter-Direct.zip" length="47083747" type="application/octet-stream" sparkle:edSignature="FPTYqV1GZ421EW1U9Xeg14CNcnd/vSKQU7QFoTl0T0cHCHTvHO6kE4pI/uSX93cMnA2Q2PmsxCwXqbb6KCH+Cg=="/>
+            <description>
+                <![CDATA[
+<h2>cyberWriter 3.998</h2>
+
+<h3>Math that leaves your prices alone</h3>
+<ul>
+    <li><strong>&ldquo;$12 to $13&rdquo; is text again.</strong> A dollar sign only starts math when it is followed by a non-space, and the closing one has to follow a non-space and can&rsquo;t be followed by a digit &mdash; the rules Pandoc uses &mdash; so prices, ranges and &ldquo;$5, but&rdquo; stay prose. <code>\$</code> is always a literal dollar.</li>
+    <li><strong>Equations come out exactly as typed.</strong> The preview and every export were losing pieces of TeX: <code>\{x\}</code> its braces, <code>\,</code> its spacing, <code>\\</code> its line break, and <code>$a^2 + b^2 = c^2$</code> got superscripts in the wrong places. Fixed everywhere math appears.</li>
+    <li>A new setting turns off <code>$&hellip;$</code> inline math altogether for notes full of dollar signs; <code>$$&hellip;$$</code> and <code>\(&hellip;\)</code> keep working.</li>
+</ul>
+
+<h3>WYSIWYG writes what you wrote</h3>
+<ul>
+    <li><strong>No more stray backslashes after editing in WYSIWYG.</strong> Switching back to Source could show escapes you never typed &mdash; <code>snake\_case</code>, <code>\[x]</code>, <code>\$</code> &mdash; and around math they broke the equation.</li>
+    <li>Callouts keep the math and formatting in their title and first line, image alt text survives, a <code>&lt;br&gt;</code> inside a line stays, and editing one table cell no longer re-spaces the rest of the table.</li>
+    <li><strong>Pasted screenshots are saved as real images.</strong> In WYSIWYG a pasted or dropped image used to be held only in memory and disappeared after a mode switch or a relaunch. It is now saved to the <code>images</code> folder beside the note, exactly like Source mode.</li>
+</ul>
+
+<h3>New</h3>
+<ul>
+    <li><strong>Scan to Note.</strong> Turn a PDF, a photo of a page, a screenshot or a sheet of paper into an editable Markdown note, read on your Mac with nothing uploaded. Headings come out as headings, lists as lists and tables as Markdown tables, and photos, charts and signatures on the page are saved beside the note and linked where they sat. File &rsaquo; Scan to Note&hellip; reads files you pick; File &rsaquo; Scan to Note from iPhone or iPad&hellip; reads a page you scan or photograph on a nearby device, with no file to save first; Insert &rsaquo; Text from PDF or Image&hellip; and Text from iPhone or iPad&hellip; put the text into the note you have open. For a PDF or picture already in your vault, right-click it and choose Convert to Note.</li>
+    <li><strong>Publish to GitHub.</strong> Share a note from your own GitHub account. Connect once in Settings &rsaquo; Publishing, then the toolbar&rsquo;s Publish button puts the open note up as a web page on your GitHub Pages site, with a link anyone can open, or as its Markdown file and pictures in a repository. Publish Vault Notes&hellip; sends several notes at once, and publishing a note again updates it at the same address. A web page can ask for a password: it is encrypted on your Mac before it is sent. Publishing is optional, and cyberWriter still needs no account.</li>
+    <li><strong>Your keys live in the Keychain.</strong> API keys for AI services move out of the app&rsquo;s preferences and into the macOS Keychain the first time 3.998 runs, on this Mac only. Your GitHub connection and any page passwords are kept there too. If you have used another copy of cyberWriter on this Mac (the App Store version, a TestFlight build or Setapp), macOS may ask once per item whether this copy may use it: choose Always Allow. It is cyberWriter reading its own items, and nothing is sent anywhere.</li>
+    <li><strong>Live reload.</strong> When another app &mdash; an AI agent, a script, git &mdash; changes a note you have open, it updates in place, keeping your place in the document. If you have unsaved edits, a bar asks whether to reload or keep yours. (Settings &rsaquo; General &rsaquo; Live Reload.)</li>
+    <li><strong>Switch vaults from the menu bar.</strong> Vault &rsaquo; Open Vault Folder&hellip; and Vault &rsaquo; Recent Vaults do what the small icon in the Files tab always did, and Open Vault&hellip; is in the command palette.</li>
+    <li><strong>Search inside the knowledge graph.</strong> The expanded graph window has its own search bar (&#8984;F), running the same search as the sidebar: names, tags, note contents and related concepts. Matching notes light up, and a list under the bar says why each one matched &mdash; its name, a tag, the line of text, or the related passage &mdash; because related ideas are found by meaning and need not contain your words. Click a row or press Return to fly to a match. In the sidebar, resting the pointer on a search result flies the small graph to that note the same way.</li>
+    <li><strong>Tags are clickable.</strong> Clicking a <code>#tag</code> in the Preview or the WYSIWYG editor opens the Files sidebar listing every note that carries it.</li>
+    <li><strong>&#8984;F works in the preview.</strong> In Preview mode &#8984;F opens a find bar over the preview with every match highlighted; in split view the preview follows your search in the source.</li>
+    <li><strong>Mirror margins for PDF.</strong> For printing double-sided, Left and Right become Inside and Outside and swap on even pages, so the binding edge can be wider. Page numbers follow the outer edge.</li>
+    <li><strong>Default View works, and offers WYSIWYG.</strong> The Default View setting was being ignored &mdash; every file opened in split view. It now decides how new windows open, and WYSIWYG is one of the choices.</li>
+</ul>
+
+<h3>Fixed</h3>
+<ul>
+    <li><strong>Typing at the end of a long note no longer jumps.</strong> The editor could shift the text some lines into typing at the bottom of a freshly opened document, and leapt half a screen when the caret reached the bottom edge. Now the caret settles halfway up the window and the text scrolls up under it one line at a time. In split view the preview follows through the space below the last line, so the newest text stays in view on both sides.</li>
+    <li><strong>Undo after a command-palette insert sticks.</strong> Undoing something inserted from the &#8984;/ palette &mdash; a drawing, Paste as Markdown, a rule &mdash; changed the editor but not the rest of the window: the preview kept the undone text, and editing in WYSIWYG afterward could save it back into the note. The editor also gets the keyboard back when the palette closes.</li>
+    <li><strong>Cancel means cancel on an API block in WYSIWYG.</strong> Cancelling &ldquo;Allow requests to &hellip;?&rdquo; from an <code>api</code> block in WYSIWYG still approved the host and sent the request. Cancel and Escape now refuse there too, as they always did in the preview.</li>
+    <li><strong>AI text written into a table or code block no longer breaks it.</strong> In WYSIWYG, with the caret in a table cell or a code block, a reply of more than one paragraph written into the note split the table in two, or the code block at the caret. It now lands just after the table or code block. A one-line result still goes in where the caret is.</li>
+    <li><strong>Find in WYSIWYG scrolls to the match.</strong> Pressing Enter or &#8984;G highlighted the next match without moving the page, so matches further down were found but never shown.</li>
+    <li><strong>No more constant rescanning in git and Obsidian vaults.</strong> Changes inside <code>.git</code>, <code>.obsidian</code>, <code>node_modules</code> and other folders the vault never lists made cyberWriter rescan the whole vault each time &mdash; steady processor use for as long as anything kept writing there, even with the window hidden. Those changes are now ignored.</li>
+    <li><strong>No blank column when widening the sidebar.</strong> Dragging the Files or Properties panel wider left the new space empty until you let go; the contents now follow the drag.</li>
+    <li><strong>The feedback form says what it is waiting for.</strong> Send Feedback stayed dimmed without explanation until name, email and message were all filled in; it now names what is missing. It also says plainly that a dragged screenshot arrives as a file path (the form sends text only), and gives up on a blocked connection after 20 seconds instead of a minute.</li>
+    <li><strong>PDF pages break between lines, never through one.</strong> A page of an exported PDF could end halfway through a line of text, a picture or a diagram, with the other half at the top of the next page. Pages now end only between lines. A heading stays with the text or figure it introduces, a picture or diagram is never split (one taller than a page is scaled to fit), and a code block or table row is kept whole unless that would leave a third of the page empty.</li>
+    <li><strong>The end of an exported PDF is no longer cut off on Macs that always show scroll bars.</strong> With Show scroll bars set to Always, or with a mouse that makes macOS show them, a PDF could lose its last lines, and page breaks and links could land in the wrong place. Exports are now the same whatever that setting is.</li>
+    <li><strong>Links in exported PDFs are clickable.</strong> In a PDF exported as pages, links came out as plain text. Web, email and phone links now open, and links within the document &mdash; a table of contents entry, a footnote and its way back &mdash; jump to the right page.</li>
+    <li><strong>Wide tables no longer get cut off in PDF exports.</strong> A table slightly wider than the page lost its right-hand columns; it now wraps long cells and, only if it must, shrinks just enough to fit. Long links in paragraphs wrap instead of running off the page, and the occasional blank last page is gone.</li>
+    <li><strong>The command palette has a menu item.</strong> It was reachable only by &#8984;/, which can&rsquo;t be typed on a German keyboard (or any layout where / needs Shift). It is now View &rsaquo; Command Palette&hellip;, shown with whatever shortcut your layout uses, plus &#8997;&#8984;P everywhere. Keyboard Shortcuts moved to &#8963;&#8984;/ (&#8679;&#8984;/ was the system&rsquo;s Help-menu key).</li>
+    <li>Slideshow keys (? for help, + and &minus; for zoom) now follow your keyboard layout.</li>
+</ul>
+
+<p style="opacity:0.75"><strong>Also fixed recently, if you are coming from 3.996 or earlier:</strong> opening a vault no longer waits an extra five seconds, and large vaults list their files while the scan is still running; the welcome screen&rsquo;s Recent Documents, Open File&hellip; and User Guide buttons no longer close the window they open into; File &gt; Open accepts Markdown files again; and Create Vault works from the empty vault pane.</p>
+                ]]>
+            </description>
+        </item>
+        <item>
             <title>Version 3.997</title>
             <link>https://cyberwriter.app</link>
             <sparkle:version>3.997</sparkle:version>
