@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0-beta.4",
-  "url": "https://github.com/uncSoft/cyberwriter-app/releases/tag/windows-1.0.0-beta.4",
-  "notes": "Public beta 4, recommended for everyone: fixes a bug that could garble a note changed by another program, a crash and empty right-click menus, and adds dragging pictures and text into a note."
+  "version": "1.0.0-beta.5",
+  "url": "https://github.com/uncSoft/cyberwriter-app/releases/tag/windows-1.0.0-beta.5",
+  "notes": "Public beta 5, recommended for everyone: saves long stretches of typing sooner, keeps accented letters in older text files, opens any file, and fixes a title bar that could ignore the mouse and a crash on closing."
 }
